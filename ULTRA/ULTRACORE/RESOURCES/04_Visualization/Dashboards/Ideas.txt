@@ -1,0 +1,21 @@
+LAYER 4 — VISUAL DASHBOARDS (Your Preference)
+
+Goal: See the system thinking.
+
+Tools to Learn (Later We Pick One)
+
+Grafana
+
+Metabase
+
+Simple Python dashboards
+
+You will visualize:
+
+Decision density
+
+Energy vs outcomes
+
+Profit per decision class
+
+This is where clarity replaces stress.
